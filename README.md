@@ -30,9 +30,9 @@ class MouhamedAbdallahDia:
         self.name        = "Mouhamed Abdallah Dia"
         self.alias       = "MAD | saotof-prog"
         self.role        = ["ML Engineer", "Full-Stack Developer", "Cybersecurity(beginner)"]
-        self.university  = "Université Alioune Diop de Bambey — Dakar, Sénégal"
+        self.university  = "Université Alioune Diop de Bambey — Diourbel, Sénégal"
         self.degree      = "Licence Informatique (Expected 2026)"
-        self.languages   = ["Français 🇫🇷", "English 🇬🇧", "Wolof 🇸🇳"]
+        self.languages   = ["Français 🇫🇷", "English", "Wolof 🇸🇳"]
         self.certs       = 25      # verified international certifications
         self.shipped     = True    # CyberTalent AI — live in production
         self.status      = "BUILDING 🟢"
@@ -40,7 +40,7 @@ class MouhamedAbdallahDia:
     def stack(self):
         return {
             "ML"        : ["scikit-learn", "TensorFlow", "Python", "Pandas", "NumPy"],
-            "Full-Stack": ["Next.js 16", "TypeScript", "Prisma ORM", "PostgreSQL", "Tailwind"],
+            "Full-Stack": ["Next.js 16", "TypeScript", "Prisma ORM", "PostgreSQL", "Tailwind", "Svelte"],
             "AI APIs"   : ["Google Gemini", "Prompt Engineering", "LLM Integration", "Agentic AI"],
             "Infra"     : ["Vercel", "Neon DB", "Azure", "Git", "Clerk Auth"],
             "Security"  : ["Kali Linux", "Wireshark", "Penetration Testing", "TCP/IP", "OSI"],
