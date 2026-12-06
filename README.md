@@ -29,7 +29,7 @@ class MouhamedAbdallahDia:
     def __init__(self):
         self.name        = "Mouhamed Abdallah Dia"
         self.alias       = "MAD | saotof-prog"
-        self.role        = ["ML Engineer", "Full-Stack Developer", "Cybersecurity Analyst"]
+        self.role        = ["ML Engineer", "Full-Stack Developer", "Cybersecurity(beginner)"]
         self.university  = "Université Alioune Diop de Bambey — Dakar, Sénégal"
         self.degree      = "Licence Informatique (Expected 2026)"
         self.languages   = ["Français 🇫🇷", "English 🇬🇧", "Wolof 🇸🇳"]
